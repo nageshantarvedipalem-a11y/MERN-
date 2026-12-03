@@ -2,7 +2,7 @@
 
 let namep = "prakash";
 console.log(namep)
- updatedName = namep
+let updatedName = namep
 updatedName = "abhinay prakash";
 console.log(updatedName)
 //pass by refernce ante when we change dulpicate value it will chanegs base value also
@@ -13,6 +13,15 @@ const details={
 
 }
 console.log(details)
-updatedDetails =details
+let updatedDetails =details
+let updated = {... details,studentName:"abhi"}
 updatedDetails.studentName ="sai prakash";
 console.log(updatedDetails)
+console.log(updated)
+
+//using array
+const array = ['prakash','sai','abhi']
+
+let modify = array
+modify[1]="koti";
+console.log(modify)
