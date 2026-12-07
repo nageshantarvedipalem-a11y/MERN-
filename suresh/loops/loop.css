@@ -1,0 +1,55 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f4f8;
+    margin:0;
+    padding:50px 15px;
+}
+
+.container{
+    background-color: rgb(164, 216, 232);
+    max-width:600px;
+    width: 100%;
+    margin:auto;
+    padding:30px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+h1{
+    color:#04349A;
+    font-size: 25px;
+}
+
+p{
+    color: #666;
+}
+button{
+    background-color: #04349a;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size: 16px;
+}
+button:hover{
+    background-color:#021f66;
+}
+#result{
+    margin-top:25px;
+    text-align:left;
+    line-height:2;
+}
+.pass{
+        color:green;
+        font-weight: bold;
+
+}
+.fail {
+    color:red;
+    font-weight:bold;
+}
