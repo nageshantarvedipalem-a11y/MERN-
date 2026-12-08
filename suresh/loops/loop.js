@@ -17,6 +17,7 @@ function calculateResult(){
     );
     //validationmarks
     if (
+        
         Number.isNaN(mark) || mark <= 0 || mark > 100
 
     ) {
@@ -77,7 +78,7 @@ function calculateResult(){
         output += subjects[x] + ":" + marks[x]+"<br>";
     }
 
-    output +=" <hr>";
+    output += "<hr>";
     output += "Total marks : " + total + "/ 600<br>";
     output += "Average:" + average.toFixed(2)+"%<br>";
     output += "Grade:"+ grade+"<br>";
