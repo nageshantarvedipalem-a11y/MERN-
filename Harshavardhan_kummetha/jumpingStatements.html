@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dayjs</title>
+</head>
+<body>
+    <script>
+        const cart = [
+          { name: "Apple", quantity: 2 },
+          { name: "Banana", quantity: 5 },
+          { name: "Mango", quantity: 0 },
+          { name: "Orange", quantity: 4 },
+          { name: "kiwi", quantity:0 }
+        ];
+        for(let i=0;i<cart.length;i++){
+            if(cart[i].quantity==0){
+                continue
+            }else{
+                document.write(`The avialable products are ${cart[i].name}  quantity avilable is ${cart[i].quantity} `+ "<br>");
+            }
+        }
+    </script>
+</body>
+</html>
