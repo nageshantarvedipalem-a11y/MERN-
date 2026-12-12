@@ -24,46 +24,122 @@
 // document.write(products[2][1],"<br>")
 // document.write(products[3][1],"<br>")
 
-let appliances = ["samrt tv","projecters","microwaves","fridges"];
+// let appliances = ["samrt tv","projecters","microwaves","fridges"];
 
-// length
-document.write(appliances.length,"<br>");
+// // length
+// document.write(appliances.length,"<br>");
 
-// slice
+// // slice
 
-let result = appliances.slice(0,2);
-document.write(result,"<br>");
+// let result = appliances.slice(0,2);
+// document.write(result,"<br>");
 
-// splice
+// // splice
 
-appliances.splice(1,0,"inverter");
-document.write(appliances,"<br>");
+// appliances.splice(1,0,"inverter");
+// document.write(appliances,"<br>");
 
-// push
+// // push
 
-appliances.push("Ac");
-document.write(appliances,"<br>");
+// appliances.push("Ac");
+// document.write(appliances,"<br>");
 
-// pop
+// // pop
 
-appliances.pop();
-document.write(appliances,"<br>");
+// appliances.pop();
+// document.write(appliances,"<br>");
 
-// shift
+// // shift
 
-appliances.shift();
-document.write(appliances,"<br>");
+// appliances.shift();
+// document.write(appliances,"<br>");
 
-// unshift
+// // unshift
 
-appliances.unshift("Ac");
-document.write(appliances,"<br>");
+// appliances.unshift("Ac");
+// document.write(appliances,"<br>");
 
-// IndexOf
+// // IndexOf
 
-let ina = appliances.indexOf("inverter");
-document.write(ina,"<br>");
+// let ina = appliances.indexOf("inverter");
+// document.write(ina,"<br>");
 
-// includes
+// // includes
 
-document.write(appliances.includes("projecters"),"<br>");
+// document.write(appliances.includes("projecters"),"<br>");
+
+// for each
+
+let fruits = ["mango","apple","banana","orange"];
+
+fruits.forEach(function(fruit){
+    document.write(fruit+"<br>");
+});
+
+// using object 
+
+let students = [
+    {rahul:24},
+    {ravi:35},
+    {ganesh:42},
+];
+students.forEach((student) => {
+    for (let key in student){
+        document.write("key: "+key+"<br>");
+        document.write("value: "+student[key]+"<br><br>")
+    }
+});
+
+// map
+
+let amount = [500,1000,1500,2000];
+
+let updateAmount = amount.map(function(amt){
+    return amt+500;
+});
+
+document.write(updateAmount,"<br>");
+
+// filter
+
+let marks = [25,36,84,57];
+
+let updateMarks = marks.filter(function(mark){
+    return mark >= 35;
+});
+
+document.write(updateMarks,"<br>");
+
+// find
+
+let scores = [130,250,600,500,460];
+
+let updateScore = scores.find(function(score){
+    return score <= 250;
+});
+
+document.write(updateScore,"<br><br>");
+
+// reduce
+
+let total = scores.reduce(function(sum,score){
+    return sum + score;
+},0);
+
+document.write(total,"<br><br>");
+
+// sort
+
+let sports = ["cricket","football","basketball","kabaddi"];
+
+sports.sort();
+
+document.write(sports,"<br><br>");
+
+let num = [1,2,3,4,5];
+
+num.sort(function(a,b){
+    return b-a;
+});
+
+document.write(num,"<br><br>");
