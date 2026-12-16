@@ -143,3 +143,21 @@ num.sort(function(a,b){
 });
 
 document.write(num,"<br><br>");
+
+// filter
+
+let numbers = [1,2,3,4,5];
+
+let result = numbers.filter(function(num){
+    return num >= 3;
+});
+
+document.write(result,"<br>")
+
+// find
+
+let result1 = numbers.find(function(numb){
+    return numb <= 3;
+});
+
+document.write(result1,"<br>");
