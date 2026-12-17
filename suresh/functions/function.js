@@ -123,11 +123,59 @@
 
 // callback function
 
-function display(name){
-    document.write("Hello " + name +" your order is placed");
-}
-function greet(callback){
-    callback("Ravi");
-}
+// function display(name){
+//     document.write("Hello " + name +" your order is placed");
+// }
+// function greet(callback){
+//     callback("Ravi");
+// }
 
-greet(display);
+// greet(display);
+
+// arrow function using map
+
+let score = [25,94,65,75];
+
+score.map((score)=>{
+    document.write(score + 50,"<br>");
+});
+
+// arrow function using for each
+
+let fruits = ["mango","apple","banana","orange"];
+
+fruits.forEach((fruits)=>{
+    document.write(fruits,"<br>");
+});
+
+// arrow function using filter
+
+let marks = [55,84,65,34,87];
+
+let mark = marks.filter(marks => marks <= 40);
+
+document.write(mark,"<br>");
+
+// arrow function using find
+
+let result = [58,45,25,84,65];
+
+let res = result.find((result) => result < 30);
+
+document.write(res,"<br>");
+
+// arrow function using reduce
+
+let prices = [100, 200, 300, 400];
+
+let total = prices.reduce((sum, price) => sum + price, 0);
+
+document.write("Total Price: " + total,"<br>");
+
+// arrow function using sort
+
+let numbers = [50, 10, 40, 20, 30];
+
+let res1 = numbers.sort((a, b) => a - b);
+
+document.write("Sorted Numbers: " + res1);
