@@ -134,48 +134,110 @@
 
 // arrow function using map
 
-let score = [25,94,65,75];
+// let score = [25,94,65,75];
 
-score.map((score)=>{
-    document.write(score + 50,"<br>");
-});
+// score.map((score)=>{
+//     document.write(score + 50,"<br>");
+// });
 
 // arrow function using for each
 
-let fruits = ["mango","apple","banana","orange"];
+// let fruits = ["mango","apple","banana","orange"];
 
-fruits.forEach((fruits)=>{
-    document.write(fruits,"<br>");
-});
+// fruits.forEach((fruits)=>{
+//     document.write(fruits,"<br>");
+// });
 
 // arrow function using filter
 
-let marks = [55,84,65,34,87];
+// let marks = [55,84,65,34,87];
 
-let mark = marks.filter(marks => marks <= 40);
+// let mark = marks.filter(marks => marks <= 40);
 
-document.write(mark,"<br>");
+// document.write(mark,"<br>");
 
 // arrow function using find
 
-let result = [58,45,25,84,65];
+// let result = [58,45,25,84,65];
 
-let res = result.find((result) => result < 30);
+// let res = result.find((result) => result < 30);
 
-document.write(res,"<br>");
+// document.write(res,"<br>");
 
 // arrow function using reduce
 
-let prices = [100, 200, 300, 400];
+// let prices = [100, 200, 300, 400];
 
-let total = prices.reduce((sum, price) => sum + price, 0);
+// let total = prices.reduce((sum, price) => sum + price, 0);
 
-document.write("Total Price: " + total,"<br>");
+// document.write("Total Price: " + total,"<br>");
 
 // arrow function using sort
 
-let numbers = [50, 10, 40, 20, 30];
+// let numbers = [50, 10, 40, 20, 30];
 
-let res1 = numbers.sort((a, b) => a - b);
+// let res1 = numbers.sort((a, b) => a - b);
 
-document.write("Sorted Numbers: " + res1);
+// document.write("Sorted Numbers: " + res1);
+
+// types of scopes
+
+// 1. global scope
+
+let product = "laptop";
+
+function displayProduct(){
+    document.write(product,"<br>");
+}
+displayProduct();
+
+var product1 = "laptop";
+
+function displayProduct1(){
+    document.write(product1,"<br>");
+}
+displayProduct1();
+
+const product2 = "laptop";
+
+function displayProduct2(){
+    document.write(product2,"<br>");
+}
+displayProduct2();
+
+// function scope
+
+function displayState(){
+    let state = "Andhra Pradesh";
+    document.write(state,"<br>");
+}
+displayState();
+
+function displayState(){
+    var state = "Telangana";
+    document.write(state,"<br>");
+}
+displayState();
+
+function displayState(){
+    const state = "Tamilnadu";
+    document.write(state,"<br>");
+}
+displayState();
+
+// block scope
+
+if(true){
+    let age = 20;
+}
+document.write(age,"<br>");
+
+if(true){
+    var age = 20;
+}
+document.write(age,"<br>");
+
+if(true){
+    const age = 20;
+}
+document.write(age,"<br>");
