@@ -1,0 +1,11 @@
+object is a blue print of a class in js 90% of contents are objects only
+
+in primitive data we can store only one data at a time but in objects we can store multiple data
+
+so most of us use objects to store data
+
+syntax for object literals
+let std={
+         object properties and actions
+};
+
