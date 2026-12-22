@@ -47,3 +47,8 @@ function modules(){
     return a / b
 }
  console.log(modules())
+
+ //call back function
+ function greet(){
+    consolr.log()
+ }
