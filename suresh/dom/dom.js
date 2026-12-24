@@ -10,3 +10,20 @@ button.addEventListener("click",function(){
     message.style.color = "green";
     select.style.color = "green";
 })
+
+let heading1 = document.getElementById("heading1");
+
+function add(){
+    heading1.classList.add("arrivals");
+    heading.classList.add("arrivals");
+}
+
+function remove(){
+    heading1.classList.remove("arrivals");
+    heading.classList.remove("arrivals");
+}
+
+function toggle(){
+    heading1.classList.toggle("arrivals");
+    heading.classList.toggle("arrivals");
+}
