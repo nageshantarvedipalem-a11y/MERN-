@@ -12,10 +12,73 @@
     <p id="select">select mobiles</p>
     <button id="change">Mobiles</button>
     <h2 id="heading1"><center>New Arrivals</center></h2>
-    <script src="dom.js"></script>
+
+    <!-- click -->
 
     <button onclick="add()">Add</button>
     <button onclick="remove()">Remove</button>
     <button onclick="toggle()">Toggle</button>
+
+    <!-- double click -->
+
+    <div id="sam">
+        <img src="samsungs26.jpg" alt="samsung" ondblclick="samsung()" height="200">
+    </div>
+
+    <!-- mouse events -->
+
+    <button id="cart">cart</button>
+
+    <!-- keyboard events -->
+
+    <h2>The keydown Event</h2>
+
+    <input id="key" type="text" placeholder="Press a key here!">
+
+    <p id="down"></p>
+
+    <!-- input events -->
+
+    <h2>The input Event</h2>
+
+    <input type="text" id="liveInput">
+    <p id="liveOutput"></p>
+
+    <h2>The focus and blur Event</h2>
+
+    <label for="enterEmail">Email: </label>
+    <input type="email" id="enterEmail">  
+    <p id="message1"></p>
+
+    <h2>The change Event</h2>
+
+    <select id="selectOption">
+        <option >Select</option>
+        <option value="html">HTML</option>
+        <option value="css">CSS</option>
+        <option value="javascript">Javascript</option>
+        <option value="reactjs">ReactJs</option>
+    </select>
+    <p id="selectedValue"></p>
+
+    <h2>submit and reset Event</h2>
+
+    <h2>Student Registration</h2>
+
+    <form id="studentForm">
+        <label for="studentName">Name:</label>
+        <input id="studentName" type="text" placeholder="Enter student name" /><br><br>
+
+        <label for="studentEmail">Email:</label>
+        <input id="studentEmail" type="email" placeholder="Enter student email" /><br><br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+    </form>
+
+    <p id="formResult"></p>
+
+    <script src="dom.js"></script>
+
 </body>
 </html>
