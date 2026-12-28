@@ -1,3 +1,4 @@
+"use strict";
 let suresh, naresh, haresh;
 
 /* function expression with parameters

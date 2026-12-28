@@ -1,4 +1,4 @@
-/*let name = "suresh";
+/* /*let name = "suresh";
 let address = "palasa,srikakulam";
 
 console.log(`name is ${name} and address is ${address}`);
@@ -38,7 +38,7 @@ let student = {
   "age OF YOU": 20,
 };
 console.log(student);
-*/
+
 
 //assign()
 //it takes two parameter source and target
@@ -79,3 +79,58 @@ let p = { name: "sai", age: 20 };
 let q = { gender: "male", address: "vizag" };
 let r = { ...p, ...q };
 console.log(r);
+
+// structuredClone
+let obj1 = { name: "sai", age: { age: 20 } };
+let obj2 = structuredClone(obj1);
+console.log(obj2);
+obj2.age.age = 40;
+console.log(obj1);
+console.log(obj2);
+
+let dhoni = {
+  name: "Dhoni",
+  age: 42,
+  "is he captian cool?": true,
+  "Teams he has played for": ["India", "CSK", "Ranchi"], //array inside object
+  "is he retired?": true,
+  "his wife": "sakshi",
+  statistics: {
+    //nested object
+    "matches played": 350,
+    "runs scored": 10000,
+    "wickets taken": 500,
+  },
+  retired: function (name) {
+    //method inside object or function inside object
+    console.log(`${name} is retired`);
+  },
+};
+console.log(dhoni);
+console.log(dhoni.retired("mahi"));
+console.log(dhoni.statistics["matches played"]);
+console.log(dhoni["Teams he has played for"][1]);
+
+//calculator object with methods
+let calculator = {
+  add: function (a, b) {
+    console.log(`addition of ${a} and ${b} is ${a + b}`);
+  },
+  subtract: function (a, b) {
+    console.log(`subtraction of ${a} and ${b} is ${a - b}`);
+  },
+  division: function (a, b) {
+    if (b == 0) {
+      console.log("can't divide by zero");
+    } else {
+      console.log(`division of ${a} and ${b} is ${a / b}`);
+    }
+  },
+};
+
+const first = Number(prompt("enter first number"));
+const second = Number(prompt("enter second number"));
+calculator.add(first, second);
+calculator.subtract(first, second);
+calculator.division(first, second);
+ */

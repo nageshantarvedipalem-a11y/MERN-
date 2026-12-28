@@ -1,0 +1,10 @@
+in js there are two modes 
+1.strict mode ---> "use strict"
+  here it doesn't allows the user to make errors if he does any error it indicates the error to the user
+2.Non strict
+  our js is defaultly in Non strict mode
+
+  SHALLOW COPY = Object.assign()
+   deep copt =Object.structuredClone();
+
+  

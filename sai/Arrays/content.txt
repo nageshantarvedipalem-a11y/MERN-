@@ -1,0 +1,1 @@
+Arrays are ordered collection where as objects are unordered collection of pairs

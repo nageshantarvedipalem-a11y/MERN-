@@ -9,3 +9,47 @@ let std={
          object properties and actions
 };
 
+object.keys() 
+This method is used to get keys of a particular object
+
+object.values()
+This method is used to get values of a particular object
+
+object.entries()
+It returns a separate array for each keys
+
+
+
+//flag properties of a object in js
+
+The Three Property Flags in a JavaScript Object
+In JavaScript, every data property (key–value pair) has three hidden property flags that control its behavior. These are:
+
+writable – Determines whether the property’s value can be reassigned.
+
+true: The value can be changed.
+
+false: The property is read‑only; reassigning it will be ignored (or throw an error in strict mode) 
+javascriptcodex.com
+javascriptcodex.com
++1
+.
+
+enumerable – Controls whether the property appears in iteration methods like for…in, Object.keys(), or Object.assign().
+
+true: The property is listed in loops and Object.keys().
+
+false: The property is hidden from these methods but still accessible directly 
+javascriptcodex.com
+javascriptcodex.com
++1
+.
+
+configurable – Decides whether the property can be deleted or its descriptor (flags) can be changed.
+
+true: The property can be deleted and its flags updated.
+
+false: The property cannot be deleted, and its flags cannot be changed (except you can still set writable from true to false) 
+
+
+accessing a property that was not avaliable in that object results tp undefined
