@@ -1,0 +1,16 @@
+* {
+  font-style: italic;
+  font-weight: 100;
+  page-margin-safety: none;
+  background-color: lavender;
+  background-clip: padding-box;
+}
+h1 {
+  font-family: "Times New Roman", Times, serif;
+}
+#name {
+  color: blue;
+}
+#result {
+  white-space: pre-line;
+}
